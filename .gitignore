@@ -1,0 +1,39 @@
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+.venv
+venv/
+env/
+
+# IDE and editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project dependencies lock
+uv.lock
+
+# Python version file
+.python-version
+
+# Generated output directories
+twitter_posts/
+screenshots_desktop/
+screenshots_mobile/
+screenshots/
+
+# Claude related
+.claude/
+
+# Build and distribution
+build/
+dist/
+*.egg-info/
+wheels/
